@@ -1,8 +1,5 @@
-#Simulador de Gestor de Procesos en Python
+# Simulador de Gestor de Procesos en Python
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
-![StdLib](https://img.shields.io/badge/Dependencias-100%25%20Biblioteca%20Est%C3%A1ndar-brightgreen)
-![Architecture](https://img.shields.io/badge/Arquitectura-Modular%20(Core%20%7C%20IPC%20%7C%20UI)-orange)
 
 Simulador modular de un sistema operativo desarrollado en Python que emula el ciclo de vida completo de los procesos (PCB), la asignación controlada de recursos físicos (CPU y memoria RAM), cuatro algoritmos clásicos de planificación, comunicación y sincronización entre procesos (IPC) y auditoría de eventos en tiempo real mediante CLI.
 
@@ -13,15 +10,13 @@ Simulador modular de un sistema operativo desarrollado en Python que emula el ci
 | Campo | Detalle |
 | :--- | :--- |
 | **Materia** | Sistemas Operativos |
-| **Institución** | [Nombre de tu Universidad / Instituto] |
+| **Institución** | Universidad Autónoma de Tamaulipas |
 | **Semestre** | Semestre 2026-3 |
-| **Profesor** | [Nombre completo del profesor] |
+| **Profesor** | Muñoz Quintero Dante Adolfo |
 
 ### Integrantes del Equipo
-* **[Nombre completo Integrante 1]** — Núcleo y gestión del ciclo de vida (`PCB`)
-* **[Nombre completo Integrante 2]** — Algoritmos de planificación (`Scheduler`)
-* **[Nombre completo Integrante 3]** — Gestión de recursos y sincronización (`IPC` / `Semaphore`)
-* **[Nombre completo Integrante 4]** — Interfaz CLI, bitácora de eventos y pruebas (`unittest`)
+* **García Rodríguez Abigail** 
+* **Del Ángel Cervantes Miguel Ángel** 
 
 ---
 
@@ -42,7 +37,6 @@ El sistema está dividido en tres capas desacopladas (`core`, `ipc`, `ui`) dentr
 ```text
 simulador-gestor-procesos/
 ├── .gitignore
-├── README.md                    # Documentación del repositorio
 ├── main.py                      # Punto de entrada principal
 ├── src/
 │   ├── __init__.py
