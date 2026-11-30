@@ -60,7 +60,6 @@ simulador-gestor-procesos/
 ├── tests/
 │   ├── __init__.py
 │   └── test_simulador.py        # Pruebas unitarias y de integración
-├── docs/
-│   └── entregable_final.pdf     # Reporte técnico del proyecto
+|
 └── capturas/
     └── ...                      # Evidencias de ejecución
